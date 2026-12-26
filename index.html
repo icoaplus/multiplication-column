@@ -227,11 +227,17 @@ body{display:flex;justify-content:center;align-items:stretch}
  .work{grid-template-columns:380px minmax(300px,1fr) minmax(280px,340px);grid-template-areas:"calc steps input" "calc steps controls"}
  .robotarea{position:absolute;left:18px;bottom:36px;margin:0}
 }
-</style></head>
+</style><style id="icoa-home-link-style">
+.icoa-home-link{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;min-height:44px!important;padding:0 18px!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;color:#0b5563!important;background:rgba(255,255,255,.92)!important;border:2px solid #0e7c86!important;border-radius:999px!important;box-shadow:0 2px 8px rgba(15,60,70,.20)!important;text-decoration:none!important;white-space:nowrap!important;font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif!important}
+.icoa-home-fixed{position:fixed!important;left:10px!important;bottom:10px!important;z-index:9999!important}
+.toolbar{height:auto!important;min-height:56px!important;justify-content:flex-start!important;overflow-x:auto!important;overflow-y:hidden!important;padding:6px 8px!important;gap:6px!important}.toolbar>*{flex:0 0 auto!important}
+@media print{.icoa-home-link{display:none!important}}
+</style>
+</head>
 <body>
 <div class="app smartphone-app">
 <div class="toolbar">
-<a class="homelink" href="https://icoaplus.github.io/materials/">ホームにもどる</a>
+<a class="homelink icoa-home-link" href="https://icoaplus.github.io/materials/">ホームにもどる</a>
 <div class="segment" id="colorToggle"><button class="active" data-v="on">色あり</button><button data-v="off">色なし</button></div>
 <div class="segment" id="guideToggle"><button class="active" data-v="on">ガイド線あり</button><button data-v="off">ガイド線なし</button></div>
 </div>
